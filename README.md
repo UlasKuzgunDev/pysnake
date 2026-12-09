@@ -1,3 +1,5 @@
+![PySnake demo](demo.gif)
+
 ## 🇬🇧 English
 
 ### Classic snake game in the terminal
